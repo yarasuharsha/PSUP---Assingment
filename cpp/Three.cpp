@@ -1,0 +1,14 @@
+#include <iostream>
+#include <string>
+using namespace std;
+int main(){
+string password;
+cout<<"Enter the password:";
+cin>>password;
+if(password=="admin123"){
+cout<<"welcome"<<endl;
+}
+return 0;
+}
+
+
